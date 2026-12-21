@@ -1,5 +1,4 @@
 {
-    "startTime": "2006-02-01T12:00:00Z",
-    "endTime": "2006-05-01T12:00:00Z",
-    "filter": true
+    "sdk": "MoveApps R SDK",
+    "year": 2014
 }
